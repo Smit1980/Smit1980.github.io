@@ -1,7 +1,8 @@
 # FF Card
 
-Public login interface: https://smit1980.github.io/FF_Card/
+Public instruction interface: https://smit1980.github.io/FF_Card/
 
-The instruction, images and access database are served by an authenticated
-Sites API. This repository contains only the public interface. It contains
-no instruction files, PINs, passwords or recipient records.
+The page opens the instruction without a PIN and shows a voluntary-support
+button at the beginning and end of the material. The interface contains no
+instruction files, PINs, passwords, keys, or recipient records; those remain
+outside this GitHub Pages repository.
